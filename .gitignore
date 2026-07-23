@@ -1,0 +1,44 @@
+# Database
+*.db
+*.sqlite3
+
+# Session files
+flask_session/
+
+# Uploads & exports
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# QR codes (generated)
+app/static/qrcodes/*
+!app/static/qrcodes/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+venv/
+.venv/
+
+# pytest
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
